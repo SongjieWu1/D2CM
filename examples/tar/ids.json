@@ -1,0 +1,27 @@
+[
+  {
+    "backend": "tar",
+    "prompt": "In a coffee shop, a menu board with 'Specials', a cup labeled 'Coffee'.",
+    "tokens": "ids.npy",
+    "noise": "noise.npy",
+    "model": "csuhan/Tar-7B-v0.1",
+    "revision": "d7bb509748fa09abea55841df6384aa25bea6dbc",
+    "seed": 42,
+    "resolution": 512,
+    "scale": 0,
+    "seq_len": 729,
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 1200,
+    "cfg": 4,
+    "dtype": "float32",
+    "attention": "eager",
+    "torch": "2.7.1+cu128",
+    "ar": "weights/TA-Tok/ar_dtok_lp_512px.pth",
+    "encoder": "weights/TA-Tok/ta_tok.pth",
+    "vq": "weights/vq_ds16_t2i.pt",
+    "steps": 50,
+    "d2cm": "D2CM-LlamaGen",
+    "checkpoint_sha256": "f4b1078ebae4be55eab6e664f567e957e5218a7a610bbe6466c8c53490c379dc"
+  }
+]

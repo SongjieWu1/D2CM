@@ -1,0 +1,9 @@
+# Inference only, after installing PyTorch and torchvision.
+transformers==4.50.0
+accelerate==1.4.0
+tokenizers==0.21.4
+huggingface-hub==0.29.3
+easydict==1.13
+einops==0.8.1
+numpy==1.26.4
+Pillow==11.1.0
